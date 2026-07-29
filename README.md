@@ -30,26 +30,5 @@ def me():
 
 ---
 
-### 🎒 Side Quests (That Aren't Really Side Quests)
-
-- 🛸 Licensed commercial drone pilot — because sometimes you need to debug your life from 400 feet up
-- 🤿 Certified scuba diver — 40 feet under is the only place my phone doesn't buzz
-- 🎬 Self-taught video editor — turns out `Ctrl+Z` works in real life too, just slower
-- ✍️ Blogger on Substack — long-form thoughts, occasionally coherent
-- 🎙️ Podcaster — yes, it's on all the platforms, no, my mom hasn't listened to all of it
-- 🏆 Hackathon enthusiast — competitive sleep deprivation, essentially
-
----
-
-### 📈 Current Status
-
-```
-[■■■■■■■■□□] 80% caffeine
-[■■■■■□□□□□] 50% confidence my code will work on the first try
-[■■■■■■■■■■] 100% going to try anyway
-```
-
----
-
 ### 📫 Let's Connect
 Always up for talking data, drones, or diving. And as an eternal optimist, I've decided being left on read just means I left them speechless.
